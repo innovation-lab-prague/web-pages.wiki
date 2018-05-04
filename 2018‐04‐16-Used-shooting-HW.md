@@ -120,7 +120,7 @@
   - 199 €
   - example in use: https://youtu.be/snBZX9P4RBw?t=236
 
-# Wanted HW
+# Required HW
 ## Audio
 - recorder Tascam DR-100
   - https://www.thomann.de/cz/tascam_dr_100_mk3.htm
