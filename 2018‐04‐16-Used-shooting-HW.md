@@ -121,14 +121,41 @@
   - example in use: https://youtu.be/snBZX9P4RBw?t=236
 
 # Wanted HW
-## Video
-
 ## Audio
-### Recorder
-- https://www.thomann.de/cz/tascam_dr_100_mk3.htm
-- https://www.thomann.de/cz/zoom_h4n_pro.htm
-- Multitrack Compact-Studios: https://www.thomann.de/gb/vicestopa_kompaktni_studia.html?oa=pra
+- recorder Tascam DR-100
+  - https://www.thomann.de/cz/tascam_dr_100_mk3.htm
+  - 344 €
+
+- 2x microphone for speaker: Røde NTG-2
+  - https://www.thomann.de/cz/rode_ntg_2.htm
+  - 2x 179 €
+- cables
+
+## Audio II
+- 2x Tascam DR-05 (recorder)
+  - https://www.thomann.de/gb/tascam_dr05.htm
+  - 2x 85 €
+- 2x IK Multimedia iRig Mic Lav (microphone)
+  - https://www.thomann.de/gb/ik_multimedia_irig_mic_lav.htm
+  - 2x 44 €
+- Zoom LiveTrak L-12 Starter Bundle (Multitrack compact studio)
+  - https://www.thomann.de/gb/zoom_livetrak_l_12_starter_bundle.htm
+  - 625 €
+- cables
+
+## Video
+- Panasonic AG-UX90EJ
+  - https://business.panasonic.co.uk/professional-camera/AG-UX90-1-type-MOS-sensor-camcorder
+  - 2140 €
 
 ## Tripod
+- Manfrotto Set MVH502A
+  - https://www.bhphotovideo.com/c/product/1012985-REG/manfrotto_mvh502a_546bk_1_pro_video_mvh502a_546b_tripod.html
+  - 430 €
+- cheap tripod
+  - 30 €
 
 ## Lights
+- StudioPRO Licht-Set
+  - https://www.amazon.de/StudioPRO-Studio-Licht-SEt-One-Quick-Gelenkarm/dp/B00KRN0SEI
+  - 250 €
