@@ -141,6 +141,8 @@
 - Zoom LiveTrak L-12 Starter Bundle (Multitrack compact studio)
   - https://www.thomann.de/gb/zoom_livetrak_l_12_starter_bundle.htm
   - 625 €
+  - introduction: https://www.youtube.com/watch?v=PUl-Rhi5FgQ
+  - review: https://www.youtube.com/watch?v=gbvtGJiRbTw
 - cables
 
 ## Video
