@@ -46,9 +46,9 @@ search: https://www.thomann.de/cz/search_dir.html?sw=Sennheiser+EW+100+G4+g-band
 - Sennheiser ew 100 G4-ME2 G-Band
   - https://www.thomann.de/cz/sennheiser_ew_100_g4_me2_g_band.htm
   - 598 €
-- Sennheiser ew 100 G4-945-S G-Band
-  - https://www.thomann.de/cz/sennheiser_ew_100_g4_945_s_g_band.htm
-  - 698 €
+- Sennheiser ew 100 G4-865-S G-Band
+  - https://www.thomann.de/cz/sennheiser_ew_100_g4_865_s_g_band.htm
+  - 745 €
 - Sennheiser ew 100 ENG G4 G-Band
   - https://www.thomann.de/gb/sennheiser_ew_100_eng_g4_g_band.htm
   - €789
