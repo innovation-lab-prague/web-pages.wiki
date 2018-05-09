@@ -41,6 +41,8 @@
   - 250 €
 
 ## Audio III wireless
+
+### Sennheiser ew 100 G4
 search: https://www.thomann.de/cz/search_dir.html?sw=Sennheiser+EW+100+G4+g-band&smcs=6969f0_6166
 
 - Sennheiser ew 100 G4-ME2 G-Band
@@ -53,3 +55,15 @@ search: https://www.thomann.de/cz/search_dir.html?sw=Sennheiser+EW+100+G4+g-band
   - https://www.thomann.de/gb/sennheiser_ew_100_eng_g4_g_band.htm
   - 798 €
   - Due back in stock on 06.06.2018 (order before)
+
+### Sennheiser AVX
+- https://www.youtube.com/watch?v=C_Gp2ntIfAE
+- https://www.youtube.com/watch?v=1nioiI_LhbQ
+- https://www.youtube.com/watch?v=IxPhes_ctuI
+
+- Sennheiser AVX-ME2 Set
+  - https://www.thomann.de/gb/sennheiser_avx_me2_set.htm
+  - 689 €
+- Sennheiser AVX-835 Set
+  - https://www.thomann.de/gb/sennheiser_avx_835_set.htm
+  - 789 €
