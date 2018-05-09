@@ -120,6 +120,17 @@
   - 199 €
   - example in use: https://youtu.be/snBZX9P4RBw?t=236
 
+#C24/C25
+- 2x Shure QLXD2 H51
+  - https://www.thomann.de/cz/shure_qlxd2_sm58_h51.htm
+  - 2x 487 € 
+- 2x Shure QLXD1 H51
+  - https://www.thomann.de/cz/shure_qlxd1_h51.htm
+  - 2x 433 €
+- 4x Shure QLXD4 H51
+  - https://www.thomann.de/cz/shure_qlxd4_h51.htm
+  - 4x 675 €
+
 # Required HW
 ## Audio
 - recorder Tascam DR-100
