@@ -41,6 +41,8 @@
   - 250 €
 
 ## Audio III wireless
+The system is not chosen yet. See following systems:
+
 
 ### Sennheiser ew 100 G4
 search: https://www.thomann.de/cz/search_dir.html?sw=Sennheiser+EW+100+G4+g-band&smcs=6969f0_6166
@@ -58,7 +60,6 @@ search: https://www.thomann.de/cz/search_dir.html?sw=Sennheiser+EW+100+G4+g-band
 
 ### Sennheiser AVX
 - https://www.youtube.com/watch?v=C_Gp2ntIfAE
-- https://www.youtube.com/watch?v=1nioiI_LhbQ
 - https://www.youtube.com/watch?v=IxPhes_ctuI
 
 - Sennheiser AVX-ME2 Set
