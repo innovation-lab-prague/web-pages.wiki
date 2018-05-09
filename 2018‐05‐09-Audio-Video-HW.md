@@ -45,6 +45,9 @@ The system is not chosen yet. See following systems:
 
 
 ### Sennheiser ew 100 G4
+- https://www.youtube.com/watch?v=LbgXvqCokYQ
+- https://www.youtube.com/watch?v=NSTjrTkuhXw
+
 search: https://www.thomann.de/cz/search_dir.html?sw=Sennheiser+EW+100+G4+g-band&smcs=6969f0_6166
 
 - Sennheiser ew 100 G4-ME2 G-Band
