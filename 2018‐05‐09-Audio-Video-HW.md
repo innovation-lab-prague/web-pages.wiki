@@ -9,16 +9,14 @@
   - 2x 179 €
 - cables
 
-## Audio II
-- 2x IK Multimedia iRig Mic Lav (microphone)
+- IK Multimedia iRig Mic Lav (microphone)
   - https://www.thomann.de/gb/ik_multimedia_irig_mic_lav.htm
-  - 2x 44 €
+  - 44 €
 - Zoom LiveTrak L-12 Starter Bundle (Multitrack compact studio)
   - https://www.thomann.de/gb/zoom_livetrak_l_12_starter_bundle.htm
   - 625 €
   - introduction: https://www.youtube.com/watch?v=PUl-Rhi5FgQ
   - review: https://www.youtube.com/watch?v=gbvtGJiRbTw
-- cables
 
 ## Video
 - Panasonic AG-UX90EJ
@@ -38,16 +36,6 @@
   - 250 €
 
 ## Audio III wireless
-The system is not chosen yet. See following systems:
-
-
-### Sennheiser ew 100 G4
-- Sennheiser Evolution Wireless ew 100/300/500 Series Comparison: https://www.youtube.com/watch?v=UFumzVBlAcA
-- https://www.youtube.com/watch?v=LbgXvqCokYQ
-- https://www.youtube.com/watch?v=NSTjrTkuhXw
-
-search: https://www.thomann.de/cz/search_dir.html?sw=Sennheiser+EW+100+G4+g-band&smcs=6969f0_6166
-
 - Sennheiser ew 100 G4-ME2 G-Band
   - https://www.thomann.de/cz/sennheiser_ew_100_g4_me2_g_band.htm
   - 598 €
@@ -58,3 +46,11 @@ search: https://www.thomann.de/cz/search_dir.html?sw=Sennheiser+EW+100+G4+g-band
   - https://www.thomann.de/gb/sennheiser_ew_100_eng_g4_g_band.htm
   - 798 €
   - Due back in stock on 06.06.2018 (order before)
+
+### info
+search: https://www.thomann.de/cz/search_dir.html?sw=Sennheiser+EW+100+G4+g-band&smcs=6969f0_6166
+
+- Sennheiser Evolution Wireless ew 100/300/500 Series Comparison: https://www.youtube.com/watch?v=UFumzVBlAcA
+- https://www.youtube.com/watch?v=LbgXvqCokYQ
+- https://www.youtube.com/watch?v=NSTjrTkuhXw
+
