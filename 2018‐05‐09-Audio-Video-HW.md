@@ -7,8 +7,8 @@
   - https://www.thomann.de/cz/rode_ntg_2.htm
   - 179 €
 - microphone: Shure SM58 LC
-  - https://www.thomann.de/cz/shure_sm58.htm
-  - 105 €
+  - https://www.thomann.de/cz/shure_sm58_set.htm
+  - 115 €
 - cables
 
 - IK Multimedia iRig Mic Lav (microphone)
