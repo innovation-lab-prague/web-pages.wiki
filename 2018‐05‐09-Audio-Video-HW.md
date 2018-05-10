@@ -9,8 +9,6 @@
 - microphone: Shure SM58 LC
   - https://www.thomann.de/cz/shure_sm58_set.htm
   - 115 €
-- cables
-
 - IK Multimedia iRig Mic Lav (microphone)
   - https://www.thomann.de/gb/ik_multimedia_irig_mic_lav.htm
   - 44 €
@@ -19,7 +17,16 @@
   - 625 €
   - introduction: https://www.youtube.com/watch?v=PUl-Rhi5FgQ
   - review: https://www.youtube.com/watch?v=gbvtGJiRbTw
-
+- cables
+  - 2x Cordial CTM 10 FM-BK
+    - https://www.thomann.de/cz/cordial_ctm10fmsw.htm
+    - 2x 20,90 €
+  - 2x Cordial CTM 5 FM-RD
+    - https://www.thomann.de/cz/cordial_ctm_5_fm_mikrofonkabel_red.htm
+    - 2x 16,40 €
+  - 2x Cordial CTM 3 FM BL
+    - https://www.thomann.de/cz/cordial_ctm_3_fm_mikrofonkabel_blau.htm
+    - 2x 14,50 €
 ## Audio wireless
 - Sennheiser ew 100 G4-ME2 G-Band
   - https://www.thomann.de/cz/sennheiser_ew_100_g4_me2_g_band.htm
