@@ -4,9 +4,9 @@
   - https://www.thomann.de/cz/tascam_dr_100_mk3.htm
   - 344 €
 
-- 2x microphone for speaker: Røde NTG-2
+- microphone for speaker: Røde NTG-2
   - https://www.thomann.de/cz/rode_ntg_2.htm
-  - 2x 179 €
+  - 179 €
 - cables
 
 - IK Multimedia iRig Mic Lav (microphone)
