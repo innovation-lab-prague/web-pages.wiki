@@ -18,24 +18,7 @@
   - introduction: https://www.youtube.com/watch?v=PUl-Rhi5FgQ
   - review: https://www.youtube.com/watch?v=gbvtGJiRbTw
 
-## Video
-- Panasonic AG-UX90EJ
-  - https://business.panasonic.co.uk/professional-camera/AG-UX90-1-type-MOS-sensor-camcorder
-  - 2140 €
-
-## Tripod
-- Manfrotto Set MVH502A
-  - https://www.bhphotovideo.com/c/product/1012985-REG/manfrotto_mvh502a_546bk_1_pro_video_mvh502a_546b_tripod.html
-  - 430 €
-- cheap tripod
-  - 30 €
-
-## Lights
-- StudioPRO Licht-Set
-  - https://www.amazon.de/StudioPRO-Studio-Licht-SEt-One-Quick-Gelenkarm/dp/B00KRN0SEI
-  - 250 €
-
-## Audio III wireless
+## Audio wireless
 - Sennheiser ew 100 G4-ME2 G-Band
   - https://www.thomann.de/cz/sennheiser_ew_100_g4_me2_g_band.htm
   - 598 €
@@ -54,3 +37,19 @@ search: https://www.thomann.de/cz/search_dir.html?sw=Sennheiser+EW+100+G4+g-band
 - https://www.youtube.com/watch?v=LbgXvqCokYQ
 - https://www.youtube.com/watch?v=NSTjrTkuhXw
 
+## Video
+- Panasonic AG-UX90EJ
+  - https://business.panasonic.co.uk/professional-camera/AG-UX90-1-type-MOS-sensor-camcorder
+  - 2140 €
+
+## Tripod
+- Manfrotto Set MVH502A
+  - https://www.bhphotovideo.com/c/product/1012985-REG/manfrotto_mvh502a_546bk_1_pro_video_mvh502a_546b_tripod.html
+  - 430 €
+- cheap tripod
+  - 30 €
+
+## Lights
+- StudioPRO Licht-Set
+  - https://www.amazon.de/StudioPRO-Studio-Licht-SEt-One-Quick-Gelenkarm/dp/B00KRN0SEI
+  - 250 €
