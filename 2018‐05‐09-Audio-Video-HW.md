@@ -10,9 +10,6 @@
 - cables
 
 ## Audio II
-- 2x Tascam DR-05 (recorder)
-  - https://www.thomann.de/gb/tascam_dr05.htm
-  - 2x 85 €
 - 2x IK Multimedia iRig Mic Lav (microphone)
   - https://www.thomann.de/gb/ik_multimedia_irig_mic_lav.htm
   - 2x 44 €
