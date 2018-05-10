@@ -27,6 +27,9 @@
   - 2x Cordial CTM 3 FM BL
     - https://www.thomann.de/cz/cordial_ctm_3_fm_mikrofonkabel_blau.htm
     - 2x 14,50 €
+  - 2x the sssnake 1936 Adapter
+    - https://www.thomann.de/cz/the_sssnake_1936_adapter.htm
+    - 2x 1,50 €
 ## Audio wireless
 - Sennheiser ew 100 G4-ME2 G-Band
   - https://www.thomann.de/cz/sennheiser_ew_100_g4_me2_g_band.htm
