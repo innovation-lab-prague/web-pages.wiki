@@ -45,6 +45,7 @@ The system is not chosen yet. See following systems:
 
 
 ### Sennheiser ew 100 G4
+- Sennheiser Evolution Wireless ew 100/300/500 Series Comparison: https://www.youtube.com/watch?v=UFumzVBlAcA
 - https://www.youtube.com/watch?v=LbgXvqCokYQ
 - https://www.youtube.com/watch?v=NSTjrTkuhXw
 
